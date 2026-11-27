@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Deal Scout — Real Black Friday 2026 Deals, Checked Today</title>
+<meta name="description" content="40 real Black Friday and Cyber Monday deals, each price-checked on 27 November 2026 at its store. Search and filter by category, store and discount.">
+<link rel="stylesheet" href="style.css">
+<script type="module" src="main.js"></script>
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap">
+    <div class="brand-row">
+      <a class="brand" href="#/">DEAL SCOUT</a>
+      <span class="sale-tag">BLACK FRIDAY 2026 &middot; LIVE</span>
+    </div>
+    <h1>The deals that are actually deals.</h1>
+    <p class="lede">40 Black Friday &amp; Cyber Monday offers, each price-checked today at its
+      store. No inflated “was” prices, no made-up discounts — every card says
+      where the price was read, when, and whether it is really a deal.</p>
+    <p class="meta-line" id="meta-line"></p>
+  </div>
+</header>
+
+<main class="wrap" id="app">
+  <section class="stats" id="stats" aria-label="Sale summary"></section>
+
+  <section class="leaderboard" id="leaderboard" aria-label="Biggest drops">
+    <h2>Biggest drops right now</h2>
+    <p class="section-note">Ranked by discount percentage. Tap any row to open the deal.</p>
+    <ol class="board" id="board"></ol>
+  </section>
+
+  <section class="finder" id="finder" aria-label="Find a deal">
+    <h2>Find a deal</h2>
+    <div class="controls">
+      <label class="search-box">
+        <span class="visually-hidden">Search deals</span>
+        <input id="q" type="search" placeholder="Search a product, brand or store…" autocomplete="off">
+      </label>
+      <label>Store
+        <select id="store"><option value="">All stores</option></select>
+      </label>
+      <label>At least
+        <select id="mindisc">
+          <option value="0">Any discount</option>
+          <option value="20">20% off</option>
+          <option value="30">30% off</option>
+          <option value="40">40% off</option>
+          <option value="50">50% off</option>
+        </select>
+      </label>
+      <label>Sort by
+        <select id="sort">
+          <option value="pct">Biggest % off</option>
+          <option value="saved">Most money saved</option>
+          <option value="price-asc">Lowest price</option>
+          <option value="price-desc">Highest price</option>
+          <option value="az">Name A–Z</option>
+        </select>
+      </label>
+    </div>
+    <div class="chips" id="chips" role="group" aria-label="Filter by category"></div>
+    <p class="result-count" id="result-count"></p>
+    <div class="grid" id="grid"></div>
+    <p class="empty" id="empty" hidden>No deals match that search. Try a different word, store or discount.</p>
+  </section>
+
+  <section class="detail" id="detail" hidden></section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <h2>How these deals were checked</h2>
+    <p>Every price on this page was read on <strong>27 November 2026</strong> from the
+      store named on the card, or from a deals roundup that names that store
+      (each card cites its source). “Was” is the store’s list price; where a
+      roundup measured against a price history instead, the card says so.
+      Prices change during the sale — the “checked” date on each card is when
+      the price held. Store links go to the store’s own search page for that
+      exact product.</p>
+    <p>Deal Scout is an independent roundup, not affiliated with Amazon,
+      Best Buy, Walmart, Dell or Nintendo. Black Friday runs Nov 19–30, 2026;
+      Cyber Monday is Nov 30, 2026.</p>
+  </div>
+</footer>
+</body>
+</html>
